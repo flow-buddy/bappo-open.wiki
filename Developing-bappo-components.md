@@ -57,11 +57,6 @@
 
 Every time you make a change in the components and want to see in storybook
 
-1. Make sure there are no flow or eslint errors
-   ```sh
-   npm run flow
-   ```
-
 1. Build bappo-components
    ```sh
    cd /path/to/bappo-components
