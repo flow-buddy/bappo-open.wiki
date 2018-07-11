@@ -3,72 +3,72 @@
 1. Clone the repo
 
 1. Install dependencies
-```sh
-cd /path/to/bappo-components
-yarn install
-```
+   ```sh
+   cd /path/to/bappo-components
+   yarn install
+   ```
 
 1. Install `flow` plugin on your editor
 
 ## Setup storybook for web
 
 1. Install dependencies
-```sh
-cd /path/to/bappo-components/storybook/storybook-web
-yarn install
-```
+   ```sh
+   cd /path/to/bappo-components/storybook/storybook-web
+   yarn install
+   ```
 
 1. Build bappo-components
-```sh
-cd /path/to/bappo-components
-npm run build
-```
+   ```sh
+   cd /path/to/bappo-components
+   npm run build
+   ```
 
 1. Start storybook
-```sh
-cd /path/to/bappo-components/storybook/storybook-web
-npm start
-```
+   ```sh
+   cd /path/to/bappo-components/storybook/storybook-web
+   npm start
+   ```
 
 ## Setup storybook for native
 
 1. Make sure you don't have any other react native app running (Kill all Metro bundler processes)
 
 1. Install app on ios simulator
-```sh
-cd /path/to/bappo-components/storybook/storybook-native
-yarn install
-react-native run-ios
-```
+   ```sh
+   cd /path/to/bappo-components/storybook/storybook-native
+   yarn install
+   react-native run-ios
+   ```
 
 1. Build bappo-components
-```sh
-cd /path/to/bappo-components/storybook/storybook-native
-./setup.sh
-```
+   ```sh
+   cd /path/to/bappo-components/storybook/storybook-native
+   ./setup.sh
+   ```
 
 1. Start storybook
-```sh
-cd /path/to/bappo-components/storybook/storybook-native
-npm run storybook -- --reset-cache
-```
+   ```sh
+   cd /path/to/bappo-components/storybook/storybook-native
+   npm run storybook -- --reset-cache
+   ```
 
 # Developing
 
 Every time you make a change in the components and want to see in storybook
 
 1. Make sure there are no flow or eslint errors
-```sh
-npm run flow
-```
+   ```sh
+   npm run flow
+   ```
 
-1. Build
-```sh
-cd /path/to/bappo-components
-npm run build
-```
+1. Build bappo-components
+   ```sh
+   cd /path/to/bappo-components
+   npm run build
+   ```
 
 1. If web storybook crashes, kill it and restart
-```
-npm start
-```
+   ```
+   npm start
+   ```
