@@ -37,8 +37,8 @@ react-native run-ios
 
 1. Build bappo-components
 ```sh
-cd /path/to/bappo-components
-npm run build
+cd /path/to/bappo-components/storybook/storybook-native
+./setup.sh
 ```
 
 1. Start storybook
