@@ -49,7 +49,14 @@ npm run storybook -- --reset-cache
 
 # Developing
 
-1. Every time you make a change in the components and want to see in storybook
+Every time you make a change in the components and want to see in storybook
+
+1. Make sure there are no flow or eslint errors
+```sh
+npm run flow
+```
+
+1. Build
 ```sh
 cd /path/to/bappo-components
 npm run build
