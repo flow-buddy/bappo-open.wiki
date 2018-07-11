@@ -24,6 +24,12 @@ cd /path/to/bappo-components
 npm run build
 ```
 
+1. Start storybook
+```sh
+cd /path/to/bappo-components/storybook/storybook-web
+npm start
+```
+
 ## Setup storybook for native
 
 1. Make sure you don't have any other react native app running (Kill all Metro bundler processes)
@@ -60,4 +66,9 @@ npm run flow
 ```sh
 cd /path/to/bappo-components
 npm run build
+```
+
+1. If web storybook crashes, kill it and restart
+```
+npm start
 ```
