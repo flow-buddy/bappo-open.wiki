@@ -58,9 +58,9 @@
 Every time you make a change in the components and want to see in storybook
 
 1. Make sure there are no eslint or flow errors
-```sh
-npm run lint && npm run flow
-```
+   ```sh
+   npm run lint && npm run flow
+   ```
 
 1. Build bappo-components
    ```sh
