@@ -47,7 +47,7 @@
    ./setup.sh
    ```
 
-1. Close metro bundler and then start storybook
+1. Close metro bundler, kill the 'example' process in simulator, then start storybook
    ```sh
    cd /path/to/bappo-components/storybook/storybook-native
    npm run storybook -- --reset-cache
