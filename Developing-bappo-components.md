@@ -53,7 +53,7 @@
    npm run storybook -- --reset-cache
    ```
 
-# Developing
+## Developing
 
 Every time you make a change in the components and want to see in storybook
 
@@ -73,11 +73,11 @@ Every time you make a change in the components and want to see in storybook
    npm start
    ```
 
-# Deploy new version to NPM
+## Deploy new version to NPM
 
 xxx
 
-# Incorporate new version in bappo-web and bappo-native
+## Incorporate new version in bappo-web and bappo-native
 
 xxx
 
