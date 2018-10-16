@@ -2,6 +2,8 @@
 
 1. Clone the repo
 
+1. Setup storybook for web and native specified below
+
 1. Install dependencies
    ```sh
    cd /path/to/bappo-components
