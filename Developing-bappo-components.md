@@ -42,6 +42,7 @@
    yarn install
    react-native run-ios
    ```
+   (Ignore error and kill the process here)
 
 1. Build bappo-components
    ```sh
