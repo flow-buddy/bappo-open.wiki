@@ -56,7 +56,13 @@
    npm run storybook -- --reset-cache
    ```
 
-## Developing
+## Developing Native
+
+Every time you make a change in the components and want to see in storybook:
+
+Open another tab, go to `storybook-native`, run `./setup.sh`, then reload in simulator
+
+## Developing Web
 
 Every time you make a change in the components and want to see in storybook
 
