@@ -82,6 +82,12 @@ Every time you make a change in the components and want to see in storybook
    npm start
    ```
 
+## When you add a third-party library
+
+Add flow lib def by running `yarn flow-typed install` under root
+
+Optional: if you want flow to skip checking the node_module, add it to `.flowconfig` - `ignore`
+
 ## Deploy new version to NPM
 
 xxx
