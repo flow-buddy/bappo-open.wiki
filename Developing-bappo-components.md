@@ -90,9 +90,11 @@ Optional: if you want flow to skip checking the node_module, add it to `.flowcon
 
 ## Deploy new version to NPM
 
-xxx
+`npm version xxx`
+
+`npm publish`
 
 ## Incorporate new version in bappo-web and bappo-native
 
-xxx
+Change the version number in `package.json` and install
 
