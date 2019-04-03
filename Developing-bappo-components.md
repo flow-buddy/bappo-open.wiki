@@ -1,3 +1,6 @@
+## Important
+React-native version 0.57.1 is the only configured version to run storybook-native for now.
+
 # Setup
 
 1. Clone the repo
@@ -44,7 +47,7 @@
    ```
    If app cannot be installed - run `cmd + option + shift + K` in xcode and try again
 
-   (Ignore error and kill the process here)
+   (Ignore error and close metro bundler)
 
 1. Build bappo-components
    ```sh
@@ -52,11 +55,12 @@
    ./setup.sh
    ```
    
-1. Close metro bundler, kill the 'example' process in simulator, then start storybook
+1. Start storybook
    ```sh
    cd /path/to/bappo-components/storybook/storybook-native
    npm run storybook -- --reset-cache
    ```
+   Then reload the 'example' app
 
 ## Developing Native
 
