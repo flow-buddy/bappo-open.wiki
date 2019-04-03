@@ -7,7 +7,7 @@
 1. Install dependencies
    ```sh
    cd /path/to/bappo-components
-   yarn install
+   npm install
    ```
 
 1. Install `flow` plugin on your editor
@@ -17,7 +17,7 @@
 1. Install dependencies
    ```sh
    cd /path/to/bappo-components/storybook/storybook-web
-   yarn install
+   npm install
    ```
 
 1. Build bappo-components
@@ -39,9 +39,11 @@
 1. Install app on ios simulator
    ```sh
    cd /path/to/bappo-components/storybook/storybook-native
-   yarn install
+   npm install
    react-native run-ios
    ```
+   If app cannot be installed - run `cmd + option + shift + K` in xcode and try again
+
    (Ignore error and kill the process here)
 
 1. Build bappo-components
@@ -49,7 +51,7 @@
    cd /path/to/bappo-components/storybook/storybook-native
    ./setup.sh
    ```
-
+   
 1. Close metro bundler, kill the 'example' process in simulator, then start storybook
    ```sh
    cd /path/to/bappo-components/storybook/storybook-native
