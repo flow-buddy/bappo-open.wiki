@@ -10,7 +10,7 @@ React-native version 0.57.1 is the only configured version to run storybook-nati
 1. Install dependencies
    ```sh
    cd /path/to/bappo-components
-   npm install
+   yarn
    ```
 
 1. Install `flow` plugin on your editor
@@ -20,7 +20,7 @@ React-native version 0.57.1 is the only configured version to run storybook-nati
 1. Install dependencies
    ```sh
    cd /path/to/bappo-components/storybook/storybook-web
-   npm install
+   yarn
    ```
 
 1. Build bappo-components
@@ -42,7 +42,7 @@ React-native version 0.57.1 is the only configured version to run storybook-nati
 1. Install app on ios simulator
    ```sh
    cd /path/to/bappo-components/storybook/storybook-native
-   npm install
+   yarn
    react-native run-ios
    ```
    If app cannot be installed - run `cmd + option + shift + K` in xcode and try again
