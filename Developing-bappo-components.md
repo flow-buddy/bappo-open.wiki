@@ -17,6 +17,10 @@ React-native version 0.57.1 is the only configured version to run storybook-nati
 
 ## Setup storybook for web
 
+1. Modify `webpack.config.js`
+
+   Uncomment the part after "only use the following for development"
+
 1. Install dependencies
    ```sh
    cd /path/to/bappo-components/storybook/storybook-web
