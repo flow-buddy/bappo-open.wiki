@@ -19,7 +19,7 @@ React-native version 0.57.1 is the only configured version to run storybook-nati
 
 1. Build bappo-components
    ```sh
-   cd /path/to/bappo-components/storybook/storybook-web
+   cd /path/to/bappo-components
    yarn
    ```
 
