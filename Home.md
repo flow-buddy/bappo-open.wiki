@@ -1,6 +1,7 @@
+![-w386](media/Logo.png)
+
 Welcome to the Bappo-Components wiki!
 
-![-w386](media/Logo.png)
 
 Please follow this working flow to develop your own components
 
