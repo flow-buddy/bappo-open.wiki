@@ -1,4 +1,3 @@
-# Step1. Install Dependencies
 
 ## Node & Yarn
 We recommend installing Node and Yarn by using [Homebrew](https://brew.sh/). Run the following command in terminal
