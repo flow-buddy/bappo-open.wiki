@@ -91,7 +91,10 @@ or
 
 react-native start --projectRoot storybook
 ```
+
+
 Go to next step untill you see the following promt
+
 ![](media/15846709533976.jpg)
 
 
@@ -104,4 +107,42 @@ cd ./bappo-open/packages/bappo-components/storybook/storybook-native
 react-native run-ios
 ```
 
+Waite for few minutes. It depends on your CPU, memory. Then you will see the storybook on mobile.
+![w200](media/15846742266884.jpg)
+
+
+
 ## 6. Run Storybook-native on a Andorid simulator
+
+* Start the web browser. Go to the storybook-native folder
+
+```bash
+cd ./bappo-open/packages/bappo-components/storybook/storybook-native/
+
+##use one of the following command
+
+npm start
+
+or
+
+react-native start --projectRoot storybook
+```
+
+
+Go to next step untill you see the following promt
+
+![](media/15846709533976.jpg)
+
+
+* Run the Storybook-native on Android simulator. 
+**Keep the web browser running**, and open **a new  terminal** then start the simulator
+
+```bash
+cd ./bappo-open/packages/bappo-components/storybook/storybook-native
+
+react-native run-android
+
+```
+
+Waite for few minutes. It depends on your CPU, memory. Then you will see the storybook on mobile.
+![w200](media/15846746007431.jpg)
