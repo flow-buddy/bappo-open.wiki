@@ -146,5 +146,5 @@ react-native run-android
 
 Waite for few minutes. It depends on your CPU, memory. Then you will see the storybook on mobile.
 
-<img width="150" height="150" src="media/15846746007431.jpg"/>
+<img height="300" src="media/15846746007431.jpg"/>
 
