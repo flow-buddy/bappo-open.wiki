@@ -145,4 +145,4 @@ react-native run-android
 ```
 
 Waite for few minutes. It depends on your CPU, memory. Then you will see the storybook on mobile.
-![w200](media/15846746007431.jpg)
+<div align=center>![w200](media/15846746007431.jpg)</div>
