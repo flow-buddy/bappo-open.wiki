@@ -108,7 +108,8 @@ react-native run-ios
 ```
 
 Waite for few minutes. It depends on your CPU, memory. Then you will see the storybook on mobile.
-![w200](media/15846742266884.jpg)
+
+<div align=center><img width="300" src="media/15846742266884.jpg"/></div>
 
 
 
