@@ -145,4 +145,4 @@ react-native run-android
 ```
 
 Waite for few minutes. It depends on your CPU, memory. Then you will see the storybook on mobile.
-![](media/15846746007431.jpg){:height="50%" width="50%"}
+<div align=center height=300 >[[media/15846746007431.jpg]]</div>
