@@ -4,7 +4,11 @@
 git clong git@github.com:bappogroup/bappo-open.git
 ```
 ## 2. Project Structure
+**bappo-components** folder is the place we develop cross-platform components for Bappo-app.
 
+**storybook** folder is the place where we store the display and testing project. This project is using [Storybook](https://storybook.js.org/) to show the use of bappo-components in each [story page](https://storybook.js.org/docs/basics/writing-stories/).
+
+Each story page is React based, components are imported from `bappo-components/src`. Developer can use it to test functions they made on their own components.
 ```sql
 .
 ├── docs -- Documentation
@@ -34,19 +38,20 @@ cd ./bappo-open/packages/bappo-components/storybook/storybook-web
 
 yarn
 ```
-2.Install Dependencies for Storybook-web
+2.Install Dependencies for Bappo-components
+
+```
+cd ./bappo-open/packages/bappo-components
+yarn
+```
+3.Install Dependencies for Storybook-native
 
 ```bash
 cd ./bappo-open/packages/bappo-components/storybook/storybook-native
 
 yarn
 ```
-3.Install Dependencies for Storybook-web
 
-```
-cd ./bappo-open/packages/bappo-components
-yarn
-```
 
 ## 4. Run Storybook-web locally
 Go Storybook-web folder and run it. 
@@ -58,8 +63,45 @@ npm start
 
 After Webpack Building, the storybook will be loaded and you can check all the existing components
 
-![](media/15846042823543.jpg)
+![](media/15846676149962.jpg)
+
 
 **Storybook-web** is for displaying Bappo-components and Functional test. Details can be seen in [Step3. Develop Components and Test](https://github.com/bappogroup/bappo-open/wiki/Step3.-Develop-Components-and-Test)
 
-## 5. Run Storybook-native on a simulator
+## 5. Run Storybook-native on a IOS simulator
+
+* Go to `ios` folder under `storybook-native` and install the Xcode project dependencies with `pod install`
+
+```bash
+cd ./bappo-open/packages/bappo-components/storybook/storybook-native/ios
+
+pod install
+```
+
+* Start the web browser. Go to the storybook-native folder
+
+```bash
+cd ./bappo-open/packages/bappo-components/storybook/storybook-native/
+
+##use one of the following command
+
+npm start
+
+or
+
+react-native start --projectRoot storybook
+```
+Go to next step untill you see the following promt
+![](media/15846709533976.jpg)
+
+
+* Run the Storybook-native on ios simulator. 
+**Keep the web browser running**, and open **a new  terminal** then start the simulator
+
+```bash
+cd ./bappo-open/packages/bappo-components/storybook/storybook-native
+
+react-native run-ios
+```
+
+## 6. Run Storybook-native on a Andorid simulator
