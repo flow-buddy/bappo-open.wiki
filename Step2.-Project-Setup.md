@@ -14,7 +14,12 @@ Each story page is React based, components are imported from `bappo-components/s
 ├── docs -- Documentation
 └── packages
     ├── bappo-components
-    │   ├── lib -- Components after compile
+    │   ├── es -- Components after compile (ES modules)
+    │   │   ├── apis
+    │   │   ├── components
+    │   │   ├── internals
+    │   │   └── primitives
+    │   ├── lib -- Components after compile (CommonJs)
     │   │   ├── apis
     │   │   ├── components
     │   │   ├── internals
@@ -93,7 +98,7 @@ react-native start --projectRoot storybook
 ```
 
 
-Go to next step untill you see the following promt
+Go to next step until you see the following prompt
 
 ![](media/15846709533976.jpg)
 
@@ -113,7 +118,7 @@ Waite for few minutes. It depends on your CPU, memory. Then you will see the sto
 
 
 
-## 6. Run Storybook-native on a Andorid simulator
+## 6. Run Storybook-native on a Android simulator
 
 * Start the web browser. Go to the storybook-native folder
 
@@ -130,7 +135,7 @@ react-native start --projectRoot storybook
 ```
 
 
-Go to next step untill you see the following promt
+Go to next step until you see the following prompt
 
 ![](media/15846709533976.jpg)
 
