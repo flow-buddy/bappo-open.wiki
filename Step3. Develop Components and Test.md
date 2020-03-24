@@ -75,7 +75,8 @@ npm start
 ```
 
 Web browser will be open automatically and you will your new components page and example, in this case is `Icon Button`
-![-w940](media/15850282824619.jpg)
+![-w940](media/15850420398461.jpg)
+
 
 ### 4.2 Test the performance on ios
 * Start the web server. Go to the storybook-native folder
@@ -97,7 +98,9 @@ react-native ios
 
 **Since Bappo-components is designed for cross platform.**
 If your components works well on mobile your will see your UI like this
-<div align=center><img width="300" src="media/15846742266884.jpg"/></div>
+
+
+<div align=center><img width="300" src="media/15850419802010.jpg"/></div>
 
 
 If there some code not compatible with mobile platform you may seen error like this.
@@ -125,7 +128,9 @@ react-native run-android
 
 **Since Bappo-components is designed for cross platform.** 
 If your components works well on mobile your will see your UI like this
-<div align=center><img width="300" src="media/15846746007431.jpg"/></div>
+
+
+<div align=center><img width="300" src="media/15850421199629.jpg"/></div>
 If there some code not compatible with mobile platform you may seen error like this.
 
 <div align=center><img width="300" src="media/15850290320137.jpg"/></div>
