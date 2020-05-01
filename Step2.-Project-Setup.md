@@ -63,7 +63,7 @@ Go Storybook-web folder and run it.
 ```bash
 cd ./bappo-open/packages/bappo-components/storybook/storybook-web
 
-npm start
+yarn start
 ```
 
 After Webpack Building, the storybook will be loaded and you can check all the existing components
