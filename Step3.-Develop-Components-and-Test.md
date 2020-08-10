@@ -11,8 +11,10 @@
 ```
 
 ## 1. Start developing
-* Go to `bappo-components/src/components` folder create a new folder for your new components. For example `IconButton`
-* Register your new component in `bappo-components/src/index.js`. For example add a new line in it as shown in the picture.
+* Go to the `bappo-components/src/components` folder to create a new folder for your new components .e.g. `IconButton`
+* Register your new component in `bappo-components/src/index.js`. 
+   * Add a new line as shown in the picture.
+
 ![](media/15846772638225.jpg)
 
 * Refer to other component folders to build your own components. Here we highly recommend using TypeScript to build your UIs.
@@ -20,7 +22,8 @@
 
 ## 2. Compile new components
 
-Every time you make a new components or modify the old one, you need to compile the code first before you test it on Story-book-web. Go to `bappo-components` folder and build it
+Every time you make a new components or modify the old one, you need to compile the code before you test it on Story-book-web. 
+* Go to `bappo-components` folder and build it
 
 **Remember to close you story-book-web**/native project before compiling new components
 
@@ -35,13 +38,13 @@ npm run build
 
 ![](media/15850267242256.jpg)
 
-If you see the prompts saying that Successfully you can go to next step.
+If you see the prompts indicating a successful build, you can go to next step.
 
 ## 3. Add new story page for the new component
 
-To let your new components can be seen on story-book. You need to add new story(displaying page). 
+To make your new components available on story-book, you need to add new story display page. 
 
-**Noticed that**: Storybook-web and Storybook-native share **the same** "story contents". So you only need to add new page under `/bappo-open/packages/bappo-components/storybook/storybook-native/storybook/stories`
+**Noticed that**: Storybook-web and Storybook-native share **the same** "story contents". You only need to add new page under `/bappo-open/packages/bappo-components/storybook/storybook-native/storybook/stories`
 
 **1.Create new story**
 Go to the `stories` folder.
@@ -56,7 +59,7 @@ Follow the patterns to build your own story page.
 
 **2.Write your example**
 
-In each `example.js` file you can write the features of your new component. The following picture shows define `name`,`color` and `onPress` event of the `IconButton` components.
+In each `example.js` file you can write the features of your new component. The following picture shows the definition of `name`,`color` and `onPress` event of the `IconButton` components.
  
 ![](media/15850277895163.jpg)
 
@@ -74,7 +77,7 @@ cd ./bappo-open/packages/bappo-components/storybook/storybook-web
 npm start
 ```
 
-Web browser will be open automatically and you will your new components page and example, in this case is `Icon Button`
+A web browser window will be open automatically. Navigate to your new components page and example, in this case `Icon Button`
 ![-w940](media/15850420398461.jpg)
 
 
