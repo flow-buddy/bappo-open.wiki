@@ -25,7 +25,7 @@
 Every time you make a new components or modify the old one, you need to compile the code before you test it on Story-book-web. 
 * Go to `bappo-components` folder and build it
 
-**Remember to close you story-book-web**/native project before compiling new components
+**Remember to close you storybook-web or storybook-native project before compiling new components**
 
 
 ```bash
