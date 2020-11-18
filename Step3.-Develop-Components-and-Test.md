@@ -96,7 +96,7 @@ npm start
 ```bash
 cd ./bappo-open/packages/bappo-components/storybook/storybook-native
 # start the simulator
-react-native ios
+react-native run-ios
 ```
 
 **Since Bappo-components is designed for cross platform.**
