@@ -1,5 +1,5 @@
 ## Important
-React-native version 0.57.1 is the only configured version to run storybook-native for now.
+React-native version 0.62.2 is a configured version to run storybook-native for now.
 
 # Setup
 
