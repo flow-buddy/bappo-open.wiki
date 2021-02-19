@@ -31,6 +31,8 @@ React-native version 0.62.2 is a configured version to run storybook-native for 
 
 ## Setup storybook for native
 
+1. Create a symlink for xcode to `node` if you don't have: `ln -s $(which node) /usr/local/bin/node`
+
 1. Make sure you don't have any other react native app running (Kill all Metro bundler processes)
 
 1. Install app on ios simulator
