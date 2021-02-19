@@ -100,3 +100,7 @@ Optional: if you want flow to skip checking the node_module, add it to `.flowcon
 
 Change the version number in `package.json` and install
 
+## Troubleshooting
+
+1. If ios buildtime gives you an error about a pod: delete the `ios/Pods` folder and `npx pod-install --repo-update`
+
